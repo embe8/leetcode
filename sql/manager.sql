@@ -23,6 +23,6 @@ ON e.id = m.managerId # e.id not e.managerId because we need to match id on Emmp
 SELECT e.name
 FROM Employee e
 JOIN Employee ee
-ON e.id = ee.managerId
-GROUP BY e.id
+ON e.id = ee.managerId  # matches each rows with id = 1 to managerId = 1
+GROUP BY e.id # consolidates all like ids
 HAVING COUNT(e.id) >= 5
