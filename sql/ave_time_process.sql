@@ -40,3 +40,12 @@ JOIN Activity a2
 GROUP BY a1.machine_id
 ORDER BY processing_time ASC
 # this is a self join where "match each start row with end row when they have the same machine id and process id"
+
+# MySQL alternate method using conditional
+SELECT machine_id, ROUND(
+    AVG(CASE WHEN activity_type = 'end' THEN timestamp END)
+    - AVG(CASE WHEN activity_type = 'start' THEN timestamp END), 3)
+    AS processing_time
+    FROM Activity
+    GROUP BY machine_id;
+
