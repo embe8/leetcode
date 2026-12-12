@@ -8,7 +8,7 @@
 #| department  | varchar |
 #| managerId   | int     |
 #+-------------+---------+
-
+# employees can also be managers so we find the employee managers who oversees at least 5 employees
 SELECT id
 FROM Employee e
 JOIN (SELECT managerId
