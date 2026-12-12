@@ -18,3 +18,11 @@ JOIN (SELECT managerId
   HAVING COUNT(managerId) >= 5
   ) m
 ON e.id = m.managerId # e.id not e.managerId because we need to match id on Emmployee e table with managerId on m table
+
+# alternate solution a self join instead of subquery like above
+SELECT e.name
+FROM Employee e
+JOIN Employee ee
+ON e.id = ee.managerId
+GROUP BY e.id
+HAVING COUNT(e.id) >= 5
