@@ -20,7 +20,7 @@ class Solution:
         res = 0
         for r in range(len(s)):
             if s[r] in mp:
-                left = max(mp[s[r]] + 1, left) # left is incremented if s[r] is mp
+                left = max(mp[s[r]] + 1, left) # left is incremented if s[r] is mp, moving left pointer to the previous index + 1, else it stays at left index (whiever is greater)
             mp[s[r]] = r # store index for current element , mp will contain element = index
             res = max(res, r - left + 1) # compare current sliding window with previous result
         return res
