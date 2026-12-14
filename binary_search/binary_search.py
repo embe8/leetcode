@@ -1,4 +1,5 @@
 # recursive solution with base case of nums[middle] == target and left > right
+# time complexity O(log n)
 class Solution:
     def binary_search(self, left: int, right: int, nums: List[int], target: int)-> int:
         if left > right: # left exceeds right
