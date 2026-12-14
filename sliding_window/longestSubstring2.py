@@ -23,16 +23,14 @@ class Solution:
         count = {}
         res = 0
 
-        l = 0
-        maxf = 0
+        left = 0
+        maxFreq = 0
         for r in range(len(s)):
-            count[s[r]] = 1 + count.get(s[r], 0)
-            maxf = max(maxf, count[s[r]])
-
-            while (r - l + 1) - maxf > k:
-                count[s[l]] -= 1
-                l += 1
-            res = max(res, r - l + 1)
-
+            count[s[r]] = 1 + count.get(s[r], 0) # update count of current char
+            maxFreq = max(maxFreq, count[s[r]])
+# if sliding window has more elements than k, remove s[left] from count{}
+            while (r - left + 1 ) - maxFreq > k:
+                count[s[left]] -= 1
+                left += 1
+            res = max(res, r - left + 1)
         return res
-        
