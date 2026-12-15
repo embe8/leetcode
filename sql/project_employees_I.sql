@@ -1,6 +1,6 @@
 # Project employees I 
 # Given table project that shows employee ID and project ID and another table named employees 
-# showing employee IDa, name and experience in years, the common PK for both is employee ID
+# showing employee IDs, name and experience in years, the common PK for both is employee ID
 
 # Problem: Find the average number of years each employee has worked in each project
 
