@@ -1,9 +1,9 @@
 # Average selling price problem in leetcode problem no. 1251
-# Coalesce is used for null values -> 0
+# Coalesce is used for null values -> 0 (returns first non-null value)
 SELECT 
     p.product_id,
     ROUND(
-        COALESCE(SUM(u.units * p.price) / SUM(u.units), 0),
+        COALESCE(SUM(u.units * p.price) / SUM(u.units), 0), 
         2
     ) AS average_price
 FROM Prices p
