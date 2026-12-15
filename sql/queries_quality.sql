@@ -10,6 +10,10 @@ Given table named queries:
 +-------------+---------+
 Find: the query that returns query name, quality (rating:position ratio)
 and poor_quality_Rating (queries with less than 3 quality)'''
+# CASE WHEN .....
+# SUM(CASE WHEN ...)
+# ROUND(SUM(CASE WHEN...), 2) round to 2 decimal places
+# TOTAL == COUNT(*)
 
 SELECT 
     query_name, 
