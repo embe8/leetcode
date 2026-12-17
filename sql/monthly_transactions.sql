@@ -38,6 +38,11 @@ GROUP BY
     country
 
 '''version 2'''
+    # LEFT(date, 7) takes first 7 chars YYYY-MM format
+    # COUNT(*) counts all rows (total transactions)
+    # SUM(approved) is the total approved transactions
+    # SUM(amount) is the total transactions amount all states
+    #SUM(approved * amount) the total approved transactions amount
 # Write your MySQL query statement below
 SELECT
     LEFT(trans_date, 7) AS month, 
