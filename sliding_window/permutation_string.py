@@ -1,4 +1,4 @@
-
+# check if s2 contains a permutation of s1 (ex. ab, abc will be true while ab, xxbiia would be False)
 class Solution:
     def checkInclusion(self, s1: str, s2: str) -> bool:
         if len(s1) > len(s2):
