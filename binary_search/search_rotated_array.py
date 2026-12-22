@@ -4,7 +4,7 @@
 # Time complexity: O(log n)
 
 class Solution:
-    def search(self, nums: List[int], target: int) -> int:
+    def search(self, nums: List[int], target: int) -> int: # first to execute
         l, r = 0, len(nums)-1
         while l < r:
             m = (l + r) //2
@@ -25,9 +25,9 @@ class Solution:
                     right = mid - 1
             return -1
 
-        result = binary_search(0, pivot - 1)
+        result = binary_search(0, pivot - 1) # next to execute, binary search left side
         if result != -1:
             return result
 
-        return binary_search(pivot, len(nums) - 1)
+        return binary_search(pivot, len(nums) - 1) # last to execute binary search right side
         
