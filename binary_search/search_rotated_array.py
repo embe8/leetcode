@@ -1,4 +1,6 @@
 # given an originally ascending array that's rotated n times, find target n's index 
+# find the pivot first using def search
+# then using the pivot, find left and right side do binary search on each until target is found
 
 class Solution:
     def search(self, nums: List[int], target: int) -> int:
