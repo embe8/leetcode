@@ -8,3 +8,9 @@ FROM (select num
   having count(num) = 1
   ) as unique_numbers
 
+# Solution 2: no subquery
+SELECT CASE WHEN COUNT(num) = 1 THEN num ELSE NULL END AS num
+FROM MyNumbers
+GROUP BY num
+ORDER BY num DESC
+LIMIT 1;
