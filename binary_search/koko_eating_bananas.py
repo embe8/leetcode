@@ -1,3 +1,9 @@
+# time complexity: O(n * log m)
+# given an array of ints piles, where piles[i] is the number of bananas in pile i,
+# and an int h, the number of hours Koko has
+# find the minimum integer eating speed k (bananas per hour) such that
+# she can eat all the piles within h hours
+
 class Solution:
     def minEatingSpeed(self, piles: List[int], h: int) -> int:
         left, right = 1, max(piles)
